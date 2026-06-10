@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Table Reservation System</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍽 Restaurant Table Reservation System</h1>
+</header>
+
+<div class="container">
+
+    <!-- Reservation Form -->
+
+    <div class="card">
+
+        <h2>Reserve Table</h2>
+
+        <input type="text" id="customerName"
+        placeholder="Customer Name">
+
+        <input type="text" id="phone"
+        placeholder="Phone Number">
+
+        <button onclick="reserveTable()">
+        Reserve Table
+        </button>
+
+    </div>
+
+    <!-- Available Tables -->
+
+    <div class="card">
+
+        <h2>Available Tables</h2>
+
+        <div id="availableTables"></div>
+
+    </div>
+
+    <!-- Search Reservation -->
+
+    <div class="card">
+
+        <h2>Search Reservation</h2>
+
+        <input type="text"
+        id="searchName"
+        placeholder="Enter Customer Name">
+
+        <button onclick="searchReservation()">
+        Search
+        </button>
+
+        <div id="searchResult"></div>
+
+    </div>
+
+    <!-- Cancel Reservation -->
+
+    <div class="card">
+
+        <h2>Cancel Reservation</h2>
+
+        <input type="text"
+        id="cancelName"
+        placeholder="Customer Name">
+
+        <button onclick="cancelReservation()">
+        Cancel
+        </button>
+
+    </div>
+
+    <!-- Reserved Tables -->
+
+    <div class="card">
+
+        <h2>Reserved Tables</h2>
+
+        <div id="reservedTables"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
